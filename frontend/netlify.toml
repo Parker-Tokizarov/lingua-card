@@ -1,0 +1,22 @@
+# Netlify конфигурация для фронтенда
+
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# SPA роутинг - все запросы идут на index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Проксирование API запросов на backend функции
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+  force = true
+
+[build.environment]
+  NODE_VERSION = "18"
+  NPM_VERSION = "9"

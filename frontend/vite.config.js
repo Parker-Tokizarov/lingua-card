@@ -10,5 +10,7 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     assetsDir: 'assets'
-  }
+  },
+  // Для корректной работы на Netlify
+  base: '/'
 });

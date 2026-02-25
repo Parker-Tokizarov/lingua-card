@@ -20,7 +20,7 @@ npm run db:init
 .\start.bat
 ```
 
-### 2. Публикация (10 минут)
+### 2. Публикация на Netlify (5 минут) 🚀
 
 ```bash
 # Загрузка на GitHub
@@ -30,14 +30,17 @@ git commit -m "Initial commit"
 git remote add origin https://github.com/YOUR_USERNAME/lingua-card.git
 git push -u origin main
 
-# Деплой:
-# Frontend → Vercel (https://vercel.com/new)
-# Backend → Railway (https://railway.app)
+# Деплой на Netlify:
+# 1. https://app.netlify.com/signup
+# 2. Import an existing project → GitHub → lingua-card
+# 3. Настройки: Base directory: frontend, Build command: npm run build
+# 4. Добавьте переменные окружения (DATABASE_URL, TELEGRAM_BOT_TOKEN, JWT_SECRET)
 ```
 
 📖 **Подробные инструкции:**
+- [`БЫСТРЫЙ_ДЕПЛОЙ_NETLIFY.md`](./БЫСТРЫЙ_ДЕПЛОЙ_NETLIFY.md) — **БЫСТРЫЙ СТАРТ (5 минут)**
+- [`ДЕПЛОЙ_НА_NETLIFY.md`](./ДЕПЛОЙ_НА_NETLIFY.md) — полная инструкция
 - [`СУПАBASE_SETUP.md`](./SUPABASE_SETUP.md) — настройка базы данных
-- [`ПОДГОТОВКА_К_ДЕПЛОЮ.md`](./ПОДГОТОВКА_К_ДЕПЛОЮ.md) — полный гайд по запуску и деплою
 
 ## 📁 Структура проекта
 

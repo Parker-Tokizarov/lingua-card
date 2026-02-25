@@ -1,0 +1,74 @@
+✅ ЧЕК-ЛИСТ ДЕПЛОЯ НА NETLIFY
+================================
+
+📋 ПОДГОТОВКА
+-------------
+[ ] 1. Файл netlify.toml создан в корне проекта
+[ ] 2. Файл frontend/netlify.toml создан
+[ ] 3. Папка netlify/functions/ с api.js создана
+[ ] 4. frontend/.env настроен (VITE_API_URL=/api)
+
+📋 GITHUB
+---------
+[ ] 1. Репозиторий создан на GitHub
+[ ] 2. Код загружен (git push)
+[ ] 3. Все файлы видны на GitHub
+
+📋 NETLIFY
+----------
+[ ] 1. Аккаунт создан (через GitHub)
+[ ] 2. Сайт создан (Import from GitHub)
+[ ] 3. Настройки сборки:
+    - Base directory: frontend
+    - Build command: npm run build
+    - Publish directory: dist
+    - Functions directory: netlify/functions
+
+📋 ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ (Netlify)
+---------------------------------
+[ ] DATABASE_URL (из Supabase)
+[ ] TELEGRAM_BOT_TOKEN (от @BotFather)
+[ ] JWT_SECRET (случайная строка 32+ символа)
+[ ] NODE_ENV = production
+
+📋 SUPABASE
+-----------
+[ ] 1. Проект создан
+[ ] 2. Connection string скопирован
+[ ] 3. Таблицы созданы (SQL из ДЕПЛОЙ_НА_NETLIFY.md)
+[ ] 4. Connection Pooling включён
+
+📋 ПРОВЕРКА
+-----------
+[ ] 1. Сайт опубликован (статус "Published")
+[ ] 2. https://your-site.netlify.app открывается
+[ ] 3. https://your-site.netlify.app/api/health возвращает {"status":"ok"}
+
+📋 TELEGRAM
+-----------
+[ ] 1. Бот создан через @BotFather
+[ ] 2. Menu Button настроен
+[ ] 3. URL установлен: https://your-site.netlify.app
+[ ] 4. Mini App открывается в Telegram
+
+🎉 ГОТОВО!
+----------
+Откройте бота в Telegram и протестируйте приложение!
+
+
+📝 ОБНОВЛЕНИЕ ПРИЛОЖЕНИЯ
+------------------------
+Просто сделайте git push - Netlify автоматически обновит сайт.
+
+cd C:\Users\Andre\Desktop\VS\lingua-card
+git add .
+git commit -m "Описание изменений"
+git push
+
+
+🆘 ЕСЛИ ЧТО-ТО НЕ РАБОТАЕТ
+--------------------------
+1. Проверьте логи в Netlify: Site overview → Deploys → Build log
+2. Проверьте переменные окружения
+3. Проверьте подключение к Supabase
+4. Откройте ДЕПЛОЙ_НА_NETLIFY.md → раздел "Возможные проблемы"
