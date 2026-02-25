@@ -1,0 +1,210 @@
+.profile-page {
+  padding: 16px;
+}
+
+.profile-header {
+  text-align: center;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.user-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  font-size: 32px;
+  color: white;
+  font-weight: 600;
+}
+
+.stats-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.stat-item {
+  background: var(--tg-theme-bg-color);
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+}
+
+.stat-value {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.stat-label {
+  font-size: 11px;
+  color: var(--tg-theme-hint-color);
+}
+
+.activity-section {
+  margin-bottom: 24px;
+}
+
+.activity-section h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.activity-calendar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 100px;
+  padding: 16px;
+  background: var(--tg-theme-bg-color);
+  border-radius: 12px;
+}
+
+.activity-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.activity-bar {
+  width: 8px;
+  border-radius: 4px;
+  transition: height 0.3s;
+  min-height: 20%;
+}
+
+.activity-day-name {
+  font-size: 10px;
+  color: var(--tg-theme-hint-color);
+}
+
+.achievements-section {
+  margin-bottom: 24px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-header h3 {
+  font-size: 16px;
+}
+
+.achievements-count {
+  font-size: 13px;
+  color: var(--tg-theme-hint-color);
+}
+
+.achievements-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.achievement-card {
+  background: var(--tg-theme-bg-color);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  box-shadow: var(--card-shadow);
+}
+
+.achievement-card.locked {
+  opacity: 0.6;
+  filter: grayscale(1);
+}
+
+.achievement-icon {
+  font-size: 40px;
+}
+
+.achievement-info h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.achievement-info p {
+  font-size: 13px;
+  color: var(--tg-theme-hint-color);
+}
+
+.achievement-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.achievement-progress .progress-bar {
+  flex: 1;
+  height: 6px;
+  background: var(--tg-theme-secondary-bg-color);
+  border-radius: 3px;
+}
+
+.achievement-progress .progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 3px;
+}
+
+.settings-section {
+  margin-bottom: 24px;
+}
+
+.settings-section h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.settings-list {
+  background: var(--tg-theme-bg-color);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.settings-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--tg-theme-secondary-bg-color);
+  cursor: pointer;
+  text-align: left;
+}
+
+.settings-item:last-child {
+  border-bottom: none;
+}
+
+.settings-icon {
+  font-size: 24px;
+}
+
+.settings-item span:nth-child(2) {
+  flex: 1;
+  font-size: 15px;
+}
+
+.settings-arrow {
+  color: var(--tg-theme-hint-color);
+}

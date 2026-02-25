@@ -1,0 +1,81 @@
+.study-page {
+  padding: 16px;
+  min-height: 100vh;
+}
+
+.study-header {
+  margin-bottom: 20px;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--tg-theme-secondary-bg-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary-gradient);
+  transition: width 0.3s;
+}
+
+.progress-text {
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 50px;
+  text-align: right;
+}
+
+.study-content {
+  margin-top: 20px;
+}
+
+.loading-state,
+.empty-state,
+.completed-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.loading-emoji,
+.empty-emoji,
+.completed-emoji {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-state h2,
+.completed-state h2 {
+  margin-bottom: 8px;
+}
+
+.completion-stats {
+  display: flex;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.completion-stat {
+  background: var(--tg-theme-secondary-bg-color);
+  padding: 16px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-emoji {
+  font-size: 24px;
+}

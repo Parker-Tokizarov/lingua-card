@@ -1,0 +1,665 @@
+📦 ЧАСТЬ 1: УСТАНОВКА НЕОБХОДИМОГО ПО
+
+    Шаг 1.1: Установка Node.js
+
+    Node.js — среда для запуска JavaScript на сервере.
+
+    Проверка (если уже установлен):
+
+     1. Откройте PowerShell (нажмите Win + X → выберите "Windows PowerShell")
+     2. Введите команду:
+
+     1    node --version
+     3. Если увидели версию (например, v20.11.0) — Node.js установлен ✅
+     4. Если ошибка "not recognized" — устанавливаем:
+
+    Установка:
+
+     1. Откройте сайт: https://nodejs.org
+     2. Нажмите зелёную кнопку "LTS" (рекомендуемая версия)
+        - Версия будет примерно v20.x.x
+     3. Скачается установщик (файл .msi)
+     4. Запустите установщик
+     5. Нажимайте "Next" → "Next" → "Install"
+        - Все настройки оставьте по умолчанию
+     6. Дождитесь установки
+     7. Нажмите "Finish"
+
+    Проверка после установки:
+
+     1. Откройте PowerShell
+     2. Введите:
+
+     1    node --version
+       Должно появиться: v20.x.x ✅
+
+     3. Введите ещё:
+
+     1    npm --version
+       Должно появиться: 10.x.x ✅
+
+    npm — менеджер пакетов Node.js (устанавливается автоматически)
+
+    ---
+
+    Шаг 1.2: Установка Git
+
+    Git — система контроля версий для загрузки на GitHub.
+
+    Проверка (если уже установлен):
+
+     1. В PowerShell введите:
+
+     1    git --version
+     2. Если увидели версию — Git установлен ✅
+     3. Если ошибка — устанавливаем:
+
+    Установка:
+
+     1. Откройте сайт: https://git-scm.com/download/win
+     2. Сайт автоматически определит Windows
+     3. Нажмите "Click here to download"
+     4. Запустите установщик
+     5. Нажимайте "Next" на всех шагах
+        - Можно оставить все настройки по умолчанию
+        - Редактор: выберите "Visual Studio Code" (если есть)
+     6. Дождитесь установки
+     7. Нажмите "Finish"
+
+    Проверка после установки:
+
+     1. Откройте PowerShell
+     2. Введите:
+
+     1    git --version
+       Должно появиться: git version 2.x.x.windows.x ✅
+
+    ---
+
+    Шаг 1.3: Установка VS Code (рекомендуется)
+
+    VS Code — редактор кода для удобной работы.
+
+    Установка:
+
+     1. Откройте сайт: https://code.visualstudio.com
+     2. Нажмите "Download for Windows"
+     3. Запустите установщик
+     4. Нажимайте "Next" → "Install"
+     5. Дождитесь установки
+     6. Нажмите "Finish"
+
+    Рекомендуемые расширения:
+
+    После установки откройте VS Code:
+
+     1. Нажмите Ctrl + Shift + X (Extensions)
+     2. Найдите и установите:
+        - ESLint
+        - Prettier
+        - GitLens
+        - Thunder Client (для тестирования API)
+
+    ---
+
+    🤖 ЧАСТЬ 2: НАСТРОЙКА TELEGRAM БОТА
+
+    Шаг 2.1: Создание бота
+
+     1. Откройте Telegram (desktop или mobile)
+     2. В поиске найдите: @BotFather
+        - У бота будет синяя галочка ✅
+     3. Нажмите "Start" или отправьте /start
+     4. Отправьте команду: /newbot
+     5. BotFather попросит ввести имя бота:
+
+     1    LinguaCard Test Bot
+     6. Теперь введите username бота:
+
+     1    LinguaCardTestBot
+       ⚠️ Важно: Username должен заканчиваться на bot
+
+     7. BotFather создаст бота и выдаст токен:
+
+     1    1234567890:AABBccDDeeFFggHHiiJJkkLLmmNNooPPqqRRssTT
+
+     8. Скопируйте токен и сохраните в надёжное место!
+
+    Шаг 2.2: Проверка бота
+
+     1. Найдите своего бота в Telegram по username
+     2. Откройте чат с ботом
+     3. Нажмите "Start"
+     4. Бот должен ответить (пока ничего не делает, это нормально)
+
+    ---
+
+    🗄️ ЧАСТЬ 3: НАСТРОЙКА БАЗЫ ДАННЫХ SUPABASE
+
+    Шаг 3.1: Регистрация на Supabase
+
+     1. Откройте сайт: https://supabase.com
+     2. Нажмите "Start your project" или "Sign Up"
+     3. Выберите "Continue with GitHub"
+        - Это быстрее и удобнее
+     4. Войдите через свой аккаунт GitHub
+     5. Подтвердите email (если потребуется)
+
+    Шаг 3.2: Создание проекта
+
+     1. После входа нажмите "New Project"
+     2. Заполните форму:
+
+       Organization:
+
+     1    Выберите существующую или создайте новую
+
+       Name:
+
+     1    lingua-card
+
+       Database Password:
+
+     1    Придумайте сложный пароль (минимум 8 символов)
+     2    Пример: MyPassword123!
+     3    ⚠️ ЗАПОМНИТЕ ИЛИ СОХРАНИТЕ ЕГО!
+
+       Region:
+
+     1    Выберите ближайший:
+     2    • Frankfurt (eu-central-1) — рекомендуется для РФ
+     3    • London (eu-west-2)
+     4    • Amsterdam (eu-west-1)
+
+     3. Нажмите "Create new project"
+
+     4. Дождитесь создания (2-5 минут)
+        - Вы увидите прогресс-бар
+        - Когда появится "Launch the Studio" — проект готов ✅
+
+    Шаг 3.3: Получение Connection String
+
+     1. В левом меню нажмите "Settings" (шестерёнка ⚙️)
+     2. Выберите "Database"
+     3. Найдите секцию "Connection string"
+     4. Переключитесь на вкладку "URI"
+     5. Скопируйте строку вида:
+
+     1 postgresql://postgres.abcdefghijk:MyPassword123@aws-0-eu-central-1.pooler.supabase.com:6543/po
+       stgres
+
+    ⚠️ Сохраните эту строку! Она понадобится для настройки .env
+
+    Шаг 3.4: Создание таблиц в базе данных
+
+     1. В левом меню нажмите "SQL Editor"
+     2. Нажмите "New query"
+     3. Откройте файл SUPABASE_SETUP.md (лежит в корне проекта)
+     4. Найдите Шаг 5.2 (SQL скрипт для создания таблиц)
+     5. Скопируйте весь SQL код
+     6. Вставьте в SQL Editor на Supabase
+     7. Нажмите "Run" (или Ctrl + Enter)
+     8. Должно появиться: "Success. No rows returned" ✅
+
+    Проверка:
+
+     1. В левом меню нажмите "Table Editor"
+     2. Вы должны увидеть 10 таблиц:
+        - users
+        - decks
+        - words
+        - repetitions
+        - groups
+        - group_members
+        - challenges
+        - challenge_participants
+        - activity_log
+        - user_settings
+
+    База данных готова! 🎉
+
+    ---
+
+    📥 ЧАСТЬ 4: УСТАНОВКА ЗАВИСИМОСТЕЙ ПРОЕКТА
+
+    Шаг 4.1: Открытие проекта
+
+    Способ 1: Через VS Code
+
+     1. Откройте VS Code
+     2. Нажмите File → Open Folder
+     3. Перейдите по пути:
+
+     1    C:\Users\Andre\Desktop\VS\lingua-card
+     4. Выберите папку lingua-card
+     5. Нажмите "Select Folder"
+     6. Если спросит "Do you trust..." — нажмите "Yes, I trust the authors"
+
+    Способ 2: Через Проводник
+
+     1. Откройте Проводник
+     2. Перейдите в папку:
+
+     1    C:\Users\Andre\Desktop\VS\lingua-card
+
+    Шаг 4.2: Установка зависимостей
+
+    Вариант A: Через install.bat (проще)
+
+     1. В папке проекта найдите файл `install.bat`
+     2. Дважды кликните по нему
+     3. Откроется чёрное окно (Command Prompt)
+     4. Дождитесь окончания установки (3-5 минут)
+     5. Когда увидите "Все зависимости установлены!" — готово ✅
+
+    Вариант B: Вручную через PowerShell
+
+     1. Откройте PowerShell в папке проекта:
+        - В Проводнике в адресной строке введите powershell
+        - Или: ПКМ в папке → "Open in Terminal"
+
+     2. Установите зависимости для backend:
+
+     1    cd backend
+     2    npm install
+       Дождитесь окончания (увидите added XXX packages)
+
+     3. Установите зависимости для frontend:
+
+     1    cd ../frontend
+     2    npm install
+
+     4. Установите зависимости для bot:
+
+     1    cd ../bot
+     2    npm install
+
+    Что происходит:
+
+     - Скачиваются все необходимые библиотеки
+     - Создаётся папка node_modules в каждой директории
+     - Обновляется package-lock.json
+
+    Шаг 4.3: Проверка установки
+
+    Проверьте, что появились папки:
+
+     1 lingua-card/
+     2 ├── backend/
+     3 │   └── node_modules/     ✅ Должна быть
+     4 ├── frontend/
+     5 │   └── node_modules/     ✅ Должна быть
+     6 └── bot/
+     7     └── node_modules/     ✅ Должна быть
+
+    Зависимости установлены! 🎉
+
+    ---
+
+    ⚙️ ЧАСТЬ 5: НАСТРОЙКА КОНФИГУРАЦИИ
+
+    Шаг 5.1: Открытие файла .env
+
+     1. Перейдите в папку:
+
+     1    C:\Users\Andre\Desktop\VS\lingua-card\backend
+     2. Найдите файл `.env`
+     3. Откройте его в VS Code или Блокноте
+
+    Шаг 5.2: Заполнение .env
+
+    Файл должен выглядеть так:
+
+      1 # ===========================================
+      2 # LinguaCard Backend Configuration
+      3 # ===========================================
+      4
+      5 # Telegram Bot Token
+      6 # Получить у @BotFather в Telegram (бесплатно)
+      7 TELEGRAM_BOT_TOKEN=1234567890:AABBccDDeeFFggHHiiJJkkLLmmNNooPPqqRRssTT
+      8
+      9 # Supabase Database Connection String
+     10 # Инструкция: SUPABASE_SETUP.md
+     11 DATABASE_URL=postgresql://postgres.abcdefghijk:MyPassword123@aws-0-eu-central-1.pooler.supaba
+        se.com:6543/postgres
+     12
+     13 # Server Settings
+     14 PORT=3000
+     15 NODE_ENV=development
+     16
+     17 # Frontend URL (для локальной разработки)
+     18 FRONTEND_URL=http://localhost:5173
+     19
+     20 # JWT Secret
+     21 JWT_SECRET=lingua-card-super-secret-key-change-in-production
+
+    Что нужно заменить:
+
+     1. TELEGRAM_BOT_TOKEN
+        - Вставьте токен из Шага 2.1
+
+     2. DATABASE_URL
+        - Вставьте Connection String из Шага 3.3
+
+     3. Остальное оставьте как есть
+
+    Шаг 5.3: Сохранение
+
+     1. Нажмите Ctrl + S (сохранить)
+     2. Закройте файл
+
+    Конфигурация готова! ✅
+
+    ---
+
+    🔧 ЧАСТЬ 6: ИНИЦИАЛИЗАЦИЯ БАЗЫ ДАННЫХ
+
+    Шаг 6.1: Открытие терминала
+
+     1. Откройте PowerShell в папке проекта:
+
+     1    C:\Users\Andre\Desktop\VS\lingua-card
+
+     2. Перейдите в папку backend:
+
+     1    cd backend
+
+    Шаг 6.2: Запуск инициализации
+
+    Выполните команду:
+
+     1 npm run db:init
+
+    Что происходит:
+
+     - Подключение к базе данных Supabase
+     - Создание всех таблиц (если не созданы)
+     - Создание индексов для ускорения
+
+    Ожидаемый результат:
+
+     1 🚀 Initializing database...
+     2 ✅ Database tables created successfully
+
+    ✅ База данных инициализирована!
+
+    Если ошибка:
+
+    "Connection refused"
+     - Проверьте DATABASE_URL в .env
+     - Убедитесь, что проект в Supabase активен
+
+    "table already exists"
+     - Это нормально! Таблицы уже созданы
+     - Пропустите этот шаг
+
+    ---
+
+    ▶️ ЧАСТЬ 7: ЗАПУСК ПРИЛОЖЕНИЯ
+
+    Шаг 7.1: Запуск через start.bat (проще)
+
+    Вариант A: start.bat
+
+     1. В папке проекта найдите `start.bat`
+     2. Дважды кликните по нему
+     3. Откроются 3 окна терминала:
+
+       Окно 1: Backend
+
+     1    Запуск backend...
+     2    🚀 LinguaCard backend running on port 3000
+
+       Окно 2: Frontend
+
+     1    Запуск frontend...
+     2    VITE v5.x.x ready in xxx ms
+     3    ➜  Local:   http://localhost:5173/
+
+       Окно 3: Bot
+
+     1    Запуск bot...
+     2    🤖 LinguaCard Bot started...
+
+     4. Не закрывайте окна! Приложение работает, пока они открыты
+
+    Шаг 7.2: Запуск вручную (3 терминала)
+
+    Терминал 1: Backend
+
+     1. Откройте PowerShell
+     2. Перейдите в backend:
+
+     1    cd C:\Users\Andre\Desktop\VS\lingua-card\backend
+     3. Запустите:
+
+     1    npm run dev
+     4. Дождитесь:
+
+     1    🚀 LinguaCard backend running on port 3000
+     5. Не закрывайте окно!
+
+    Терминал 2: Frontend
+
+     1. Откройте второй PowerShell
+     2. Перейдите в frontend:
+
+     1    cd C:\Users\Andre\Desktop\VS\lingua-card\frontend
+     3. Запустите:
+
+     1    npm run dev
+     4. Дождитесь:
+
+     1    VITE v5.x.x ready in xxx ms
+     2    ➜  Local:   http://localhost:5173/
+     5. Не закрывайте окно!
+
+    Терминал 3: Bot (опционально)
+
+     1. Откройте третий PowerShell
+     2. Перейдите в bot:
+
+     1    cd C:\Users\Andre\Desktop\VS\lingua-card\bot
+     3. Запустите:
+
+     1    npm run dev
+     4. Дождитесь:
+
+     1    🤖 LinguaCard Bot started...
+     5. Не закрывайте окно!
+
+    ---
+
+    ✅ ЧАСТЬ 8: ПРОВЕРКА РАБОТЫ
+
+    Шаг 8.1: Проверка Backend
+
+     1. Откройте браузер
+     2. Перейдите по ссылке:
+
+     1    http://localhost:3000/api/health
+     3. Должно вернуться:
+
+     1    {"status":"ok","timestamp":"2025-02-25T..."}
+
+    ✅ Backend работает!
+
+    Шаг 8.2: Проверка Frontend
+
+     1. Откройте браузер
+     2. Перейдите по ссылке:
+
+     1    http://localhost:5173
+     3. Должно открыться приложение:
+        - Заголовок: "Привет, друг!"
+        - Кнопки: "Начать занятие", "Игры", и т.д.
+
+    ✅ Frontend работает!
+
+    ⚠️ Примечание: Может появиться ошибка Telegram initData — это нормально для браузера. В Telegram
+    всё будет работать.
+
+    Шаг 8.3: Проверка Bot
+
+     1. Откройте Telegram
+     2. Найдите своего бота по username
+     3. Отправьте команду: /start
+     4. Бот должен ответить приветственным сообщением с кнопками
+
+    ✅ Bot работает!
+
+    Шаг 8.4: Проверка Mini App в Telegram
+
+     1. В боте нажмите кнопку "Открыть приложение" (или Menu Button слева от поля ввода)
+     2. Должно открыться Mini App внутри Telegram
+     3. Проверьте:
+        - ✅ Главная страница загружается
+        - ✅ Кнопки работают
+        - ✅ Навигация работает
+
+    ✅ Mini App работает!
+
+    ---
+
+    🆘 ЧАСТЬ 9: РЕШЕНИЕ ПРОБЛЕМ
+
+    Проблема 1: "npm is not recognized"
+
+    Причина: Node.js не установлен или не в PATH
+
+    Решение:
+     1. Переустановите Node.js
+     2. Перезапустите PowerShell
+     3. Проверьте: node --version
+
+    Проблема 2: "git is not recognized"
+
+    Причина: Git не установлен или не в PATH
+
+    Решение:
+     1. Переустановите Git
+     2. Перезапустите PowerShell
+     3. Проверьте: git --version
+
+    Проблема 3: "Connection refused" (Backend)
+
+    Причина: Неверный DATABASE_URL
+
+    Решение:
+     1. Проверьте .env в backend
+     2. Убедитесь, что Connection String правильный
+     3. Проверьте, что проект в Supabase активен
+     4. Перезапустите backend
+
+    Проблема 4: "password authentication failed"
+
+    Причина: Неверный пароль от базы данных
+
+    Решение:
+     1. В Supabase: Settings → Database
+     2. Нажмите "Reset Database Password"
+     3. Задайте новый пароль
+     4. Обновите DATABASE_URL в .env
+     5. Перезапустите backend
+
+    Проблема 5: Порт 3000 занят
+
+    Причина: Другое приложение использует порт 3000
+
+    Решение:
+     1. В backend/.env измените:
+
+     1    PORT=3001
+     2. Перезапустите backend
+     3. Откройте: http://localhost:3001
+
+    Проблема 6: Frontend не подключается к Backend
+
+    Причина: Неправильный API URL
+
+    Решение:
+     1. Проверьте, что backend запущен на порту 3000
+     2. В frontend/src/hooks/useApi.js проверьте:
+
+     1    const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+     3. Перезапустите frontend
+
+    Проблема 7: Бот не отвечает
+
+    Причина: Бот не запущен или неверный токен
+
+    Решение:
+     1. Проверьте TELEGRAM_BOT_TOKEN в .env
+     2. Убедитесь, что бот не запущен дважды
+     3. Перезапустите bot
+     4. Проверьте интернет-соединение
+
+    Проблема 8: Таблицы не создаются
+
+    Причина: SQL скрипт не выполнен
+
+    Решение:
+     1. Откройте Supabase Dashboard
+     2. SQL Editor → New query
+     3. Вставьте SQL из SUPABASE_SETUP.md
+     4. Нажмите Run
+     5. Проверьте Table Editor
+
+    ---
+
+    📊 ИТОГОВАЯ ПРОВЕРКА
+
+    Чек-лист успешного запуска:
+
+     - [ ] Node.js установлен (node --version)
+     - [ ] Git установлен (git --version)
+     - [ ] Telegram Bot создан (токен получен)
+     - [ ] Supabase проект создан (Connection String получен)
+     - [ ] Файл .env заполнен
+     - [ ] Зависимости установлены (node_modules есть)
+     - [ ] База данных инициализирована (npm run db:init)
+     - [ ] Backend запущен (порт 3000)
+     - [ ] Frontend запущен (порт 5173)
+     - [ ] Bot запущен
+     - [ ] http://localhost:3000/api/health работает
+     - [ ] http://localhost:5173 открывается
+     - [ ] Бот отвечает на /start
+     - [ ] Mini App открывается в Telegram
+
+    Если все пункты отмечены — приложение полностью работает! 🎉
+
+    ---
+
+    📞 ПОДДЕРЖКА
+
+    Файлы с документацией:
+
+     - БЫСТРЫЙ_СТАРТ.txt — краткая инструкция
+     - SUPABASE_SETUP.md — настройка базы данных
+     - ПОДГОТОВКА_К_ДЕПЛОЮ.md — деплой на платформы
+     - README.md — документация проекта
+
+    Полезные ссылки:
+
+     - Supabase: https://supabase.com/docs
+     - Node.js: https://nodejs.org/docs
+     - Telegram Bot API: https://core.telegram.org/bots/api
+     - Vercel: https://vercel.com/docs
+     - Railway: https://docs.railway.app
+
+    ---
+
+    🎉 ГОТОВО!
+
+    Приложение LinguaCard полностью установлено и запущено!
+
+    Теперь вы можете:
+     - ✅ Учить слова через Mini App в Telegram
+     - ✅ Добавлять новые слова
+     - ✅ Использовать интервальные повторения
+     - ✅ Играть в мини-игры
+     - ✅ Отслеживать прогресс
+
+    Следующий шаг: Загрузить на GitHub и опубликовать в интернете!
+
+    Успехов в изучении языков! 🌍📚
